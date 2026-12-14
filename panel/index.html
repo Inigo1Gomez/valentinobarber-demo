@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta name="robots" content="noindex" />
+    <script>
+      (function () {
+        var p = new URLSearchParams(location.search);
+        var ruta = p.get('ruta');
+        if (ruta === null) return;
+        p.delete('ruta');
+        var resto = p.toString();
+        history.replaceState(null, '', location.pathname + ruta + (resto ? '?' + resto : '') + location.hash);
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Panel · Valentino Barber</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <link rel="icon" type="image/svg+xml" href="/valentinobarber-demo/panel/favicon.svg" />
+    <script type="module" crossorigin src="/valentinobarber-demo/panel/assets/index-k5AuxrTL.js"></script>
+    <link rel="stylesheet" crossorigin href="/valentinobarber-demo/panel/assets/index-CVPaGgYy.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

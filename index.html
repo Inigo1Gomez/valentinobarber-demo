@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es-CL" data-movimiento="propio">
+  <head>
+    <meta name="robots" content="noindex" />
+    <script>
+      (function () {
+        var p = new URLSearchParams(location.search);
+        var ruta = p.get('ruta');
+        if (ruta === null) return;
+        p.delete('ruta');
+        var resto = p.toString();
+        history.replaceState(null, '', location.pathname + ruta + (resto ? '?' + resto : '') + location.hash);
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Valentino Barber · Reserva tu hora</title>
+    <meta name="description" content="Reserva tu hora en Valentino Barber: cortes, fades, barba y afeitado. Elige servicio, día y hora en un minuto. Pago en el local." />
+    <meta name="theme-color" content="#0b0b0c" />
+    <meta property="og:title" content="Valentino Barber · Reserva tu hora" />
+    <meta property="og:description" content="Cortes, fades y barba. Reserva en un minuto, paga en el local." />
+    <link rel="icon" type="image/svg+xml" href="/valentinobarber-demo/favicon.svg" />
+    <script type="module" crossorigin src="/valentinobarber-demo/assets/index-DhUSKgth.js"></script>
+    <link rel="stylesheet" crossorigin href="/valentinobarber-demo/assets/index-Bghpci8-.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

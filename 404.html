@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Valentino Barber</title>
+    <script>
+      (function () {
+        var base = "/valentinobarber-demo/";
+        var l = window.location;
+        var app = l.pathname.indexOf(base + 'panel/') === 0 ? base + 'panel/' : base;
+        var ruta = l.pathname.indexOf(app) === 0 ? l.pathname.slice(app.length) : '';
+        l.replace(app + '?ruta=' + encodeURIComponent(ruta) + (l.search ? '&' + l.search.slice(1) : '') + l.hash);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

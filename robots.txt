@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /mis-reservas
+Disallow: /ingresar
+Disallow: /registro
